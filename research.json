@@ -1,0 +1,479 @@
+{
+ "people": [
+  {
+   "name": "sara-bredberg",
+   "title": "Sara Bredberg",
+   "role": {
+    "en": "Medical student",
+    "sv": "Läkarstudent"
+   }
+  },
+  {
+   "name": "kasper-helmersson",
+   "title": "Kasper Helmersson",
+   "role": {
+    "en": "Medical student",
+    "sv": "Läkarstudent"
+   }
+  },
+  {
+   "name": "oscar-lapidus",
+   "title": "Oscar Lapidus",
+   "role": {
+    "en": "PhD Student",
+    "sv": "Doktorand"
+   },
+   "ki": "oscar-lapidus",
+   "ki_sv": "oscar-lapidus",
+   "uid": "b3NjbGFw"
+  },
+  {
+   "name": "denise-nilsson",
+   "title": "Denise Nilsson",
+   "role": {
+    "en": "PhD Student",
+    "sv": "Doktorand"
+   },
+   "ki": "denise-nilsson",
+   "ki_sv": "denise-nilsson",
+   "uid": "ZGVubmls"
+  },
+  {
+   "name": "aurora-sandart",
+   "title": "Aurora Sandart",
+   "role": {
+    "en": "Medical student",
+    "sv": "Läkarstudent"
+   }
+  },
+  {
+   "name": "charlotta-ahrling",
+   "title": "Charlotta Åhrling",
+   "role": {
+    "en": "Medical student",
+    "sv": "Läkarstudent"
+   }
+  }
+ ],
+ "projects": [
+  {
+   "name": "ai-based-trauma-triage",
+   "title": {
+    "en": "AI-based Trauma Triage",
+    "sv": "AI-based Trauma Triage"
+   },
+   "summary": {
+    "en": "",
+    "sv": ""
+   },
+   "status": "ongoing",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "name": "trauma-triage-in-regional-trauma-systems",
+   "title": {
+    "en": "Trauma triage in regional trauma systems",
+    "sv": "Triagering av traumapa\u0000enter i regionala traumsystem"
+   },
+   "summary": {
+    "en": "",
+    "sv": ""
+   },
+   "status": "ongoing",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  }
+ ],
+ "grants": [
+  {
+   "funder": "Carnegiestiftelsen",
+   "year": 2026,
+   "holders": [
+    "Oscar Lapidus"
+   ],
+   "project": "ai-based-trauma-triage",
+   "amount": 200000
+  },
+  {
+   "funder": "Laerdal Foundation",
+   "year": 2026,
+   "holders": [
+    "Oscar Lapidus",
+    "Rebecka Rubenson Wahlin",
+    "Denise Bäckström"
+   ],
+   "project": "ai-based-trauma-triage",
+   "amount": 400000
+  },
+  {
+   "funder": "Löf regionernas ömsesidiga försäkringsbolag",
+   "year": 2025,
+   "holders": [
+    "Oscar Lapidus"
+   ],
+   "project": "ai-based-trauma-triage",
+   "amount": 275000
+  },
+  {
+   "funder": "Löf regionernas ömsesidiga försäkringsbolag",
+   "year": 2024,
+   "holders": [
+    "Oscar Lapidus",
+    "Rebecka Rubenson Wahlin",
+    "Denise Bäckström"
+   ],
+   "project": "",
+   "amount": 140000
+  },
+  {
+   "funder": "Stiftelsen Guldbyxan",
+   "year": 2024,
+   "holders": [
+    "Oscar Lapidus"
+   ],
+   "project": "",
+   "amount": 100000
+  },
+  {
+   "funder": "Löf regionernas ömsesidiga försäkringsbolag",
+   "year": 2023,
+   "holders": [
+    "Oscar Lapidus",
+    "Rebecka Rubenson Wahlin",
+    "Denise Bäckström"
+   ],
+   "project": "",
+   "amount": 75000
+  }
+ ],
+ "publications": [
+  {
+   "kind": "thesis",
+   "title": "Influence of prehospital physicians on survival and on-scene time for severely injured trauma patients in Sweden",
+   "authors": "Söderqvist J, Lapidus O, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2026",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "article",
+   "title": "Physician-staffed prehospital units for severely injured patients in the Stockholm trauma system – is there a survival benefit?",
+   "authors": "Helmersson K, Lapidus O, Alm T, Bäckström D, Rubenson Wahlin R",
+   "journal": "European Journal of Trauma and Emergency Surgery",
+   "year": "2026",
+   "doi": "10.1007/s00068-026-03270-w",
+   "members": [
+    "Kasper Helmersson",
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Predictive Performance of the Revised Trauma Score for Identifying Severe Injury",
+   "authors": "Westerberg Ekman L, Lapidus O, Sandart A, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2026",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus",
+    "Aurora Sandart"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Prehospital triage among severely injured patients in the Stockholm trauma system – A retrospective cohort study of prevalence and associated factors",
+   "authors": "Lindeman T, Lapidus O, Helmersson K, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2026",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus",
+    "Kasper Helmersson"
+   ]
+  },
+  {
+   "kind": "article",
+   "title": "Trauma patients ≥ 65 years old constitute 40% of severely injured adult trauma patients in Sweden - a 10-year analysis of geriatric trauma prevalence",
+   "authors": "Bredberg S, Modalen E, Jöneby C, Nilsson D, Lapidus O",
+   "journal": "European Journal of Trauma and Emergency Surgery: Official Publication of the European Trauma Society",
+   "year": "2026",
+   "doi": "10.1007/s00068-026-03226-0",
+   "members": [
+    "Sara Bredberg",
+    "Denise Nilsson",
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Trauma Team Activation Prediction from Emergency Department Intake Notes : A Comparison of NLP Methods Under Extreme Class Imbalance",
+   "authors": "Sparr A",
+   "journal": "KTH Royal Institute of Technology",
+   "year": "2026",
+   "doi": "",
+   "members": []
+  },
+  {
+   "kind": "article",
+   "title": "Trends in low-energy mechanisms of injury at the regional trauma center in Stockholm, Sweden during 2014–2023",
+   "authors": "Bredberg S, Nilsson D, Sandart A, Christiansen F, Bäckström D, Rubenson Wahlin R, Lapidus O",
+   "journal": "European Journal of Trauma and Emergency Surgery",
+   "year": "2026",
+   "doi": "10.1007/s00068-025-03067-3",
+   "members": [
+    "Sara Bredberg",
+    "Denise Nilsson",
+    "Aurora Sandart",
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Undertriage and factors associated with 30-day mortality in the Stockholm trauma system across injury severity intervals",
+   "authors": "Tjuntonov A, Lapidus O, Bredberg S, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2026",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus",
+    "Sara Bredberg"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Emergency interventions for trauma patients at trauma center and non-trauma-center hospitals",
+   "authors": "Belusa E, Lapidus O, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Influence of emergency medical services pre-alerts on the triage of severely injured trauma patients – A retrospective registry based observational study",
+   "authors": "Lahdo P, Lapidus O, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Mortality prediction at trauma center and non-trauma-center hospitals – Is the Revised Trauma Score still reliable?",
+   "authors": "Sandart A, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Aurora Sandart",
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Physician-staffed prehospital units for severely injured patients in the Stockholm trauma system – is there a survival benefit? A retrospective cohort study",
+   "authors": "Helmersson K, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Kasper Helmersson",
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Prehospital endotracheal intubation in unconscious patients with head trauma – Does intubation improve survival?",
+   "authors": "Nyman O, Lapidus O, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Secondary transport of severely injured patients in the Stockholm trauma system – Does prehospital undertriage affect survival?",
+   "authors": "Lindberg N, Lapidus O, Helmersson K, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus",
+    "Kasper Helmersson"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Trauma mortality prediction across age groups and hospital types using the Revised Trauma Score",
+   "authors": "Khatibi Shahidi N, Lapidus O, Alm T, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Trauma patients are getting older – is this reflected in the rate of low-energy mechanisms of injury? A retrospective single-center cohort study",
+   "authors": "Bredberg S, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Sara Bredberg",
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Trauma patient´s outcome treated at a non-trauma center in Stockholm – An investigation of the level of experience of the treating physician",
+   "authors": "Heins T, Lapidus O, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Trauma team activation criteria at non-trauma-center hospitals – Are the Swedish guidelines accurate enough?",
+   "authors": "Alm T, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2025",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Are trauma patients getting older? A retrospective registry-based study",
+   "authors": "Modalen E, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2024",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Prehospital trauma triage accuracy in the Stockholm trauma system",
+   "authors": "Duran CS, Lapidus O, Lundquist J, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2024",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Supervised Machine Learning for Identification of Severely Injured Trauma Patients",
+   "authors": "Jóhannsson SA",
+   "journal": "KTH Royal Institute of Technology",
+   "year": "2024",
+   "doi": "",
+   "members": []
+  },
+  {
+   "kind": "article",
+   "title": "Trauma team activation and triage of severely injured patients at one non-trauma-center hospital in Stockholm",
+   "authors": "Lapidus O, Bäckström D, Hammarqvist F, Wladis A, Rubenson Wahlin R",
+   "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+   "year": "2024",
+   "doi": "10.1186/s13049-024-01295-x",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "Triage accuracy and trauma team activation for severely injured patients – is age a risk factor for undertriage? A retrospective single-center study",
+   "authors": "Jöneby C, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2024",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "thesis",
+   "title": "The Effects of Prehospital Physician Staffing and Helicopter Emergency Services on the Mortality of Swedish Trauma Patients – A nationwide registry-based cohort study",
+   "authors": "Selegran J, Lapidus O, Bäckström D, Rubenson Wahlin R",
+   "journal": "Karolinska Institutet",
+   "year": "2023",
+   "doi": "",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  },
+  {
+   "kind": "article",
+   "title": "Trauma patient transport to hospital using helicopter emergency medical services or road ambulance in Sweden: a comparison of survival and prehospital time intervals",
+   "authors": "Lapidus O, Rubenson Wahlin R, Bäckström D",
+   "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+   "year": "2023",
+   "doi": "10.1186/s13049-023-01168-9",
+   "members": [
+    "Oscar Lapidus"
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "triage",
+   "name": {
+    "en": "AI-based Triage",
+    "sv": "AI-baserad triage"
+   },
+   "description": {
+    "en": "TTA level from an AI model that reads a description of the case",
+    "sv": "Larmnivå från en AI-modell som läser en beskrivning av fallet"
+   },
+   "badge": "internal",
+   "project": ""
+  },
+  {
+   "id": "guidelines",
+   "name": {
+    "en": "Swedish National Trauma Triage Criteria",
+    "sv": "Nationella traumalarmskriterier"
+   },
+   "description": {
+    "en": "TTA level from the Swedish National Trauma Triage Criteria",
+    "sv": "Larmnivå enligt Nationella traumalarmskriterier"
+   },
+   "badge": "",
+   "project": ""
+  },
+  {
+   "id": "transport",
+   "name": {
+    "en": "Stockholm Trauma Transport Criteria",
+    "sv": "Traumastyrning, Region Stockholm"
+   },
+   "description": {
+    "en": "When to transport a trauma patient directly to a trauma centre",
+    "sv": "När en traumapatient ska köras direkt till ett traumacenter"
+   },
+   "badge": "",
+   "project": ""
+  }
+ ]
+}
